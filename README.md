@@ -1,5 +1,9 @@
 # dotfiles
 
+> [!IMPORTANT]
+> `dotfiles` has been deprecated and this repo archived
+> See <https://shelltools.pro/products/shell-scripting/workbench/> for details of its replacement
+
 An Ansible-native, XDG-compliant dotfiles system for Fedora/RHEL, Ubuntu/Debian, macOS, and WSL2.
 Manages shell configuration, git identity, and SSH key structure — and keeps itself, plus any number of registered external add-on repos (editor config, AI tooling, or anything else you point it at), up to date via background sync timers. See [External sync](docs/external-sync.md) for the add-on repo engine.
 
